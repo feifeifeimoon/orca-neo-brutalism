@@ -6,7 +6,7 @@ High-contrast Neo Brutalism and pop-art color themes for [Orca](https://github.c
 
 ## Install
 
-- [Open in Orca](https://orca.dev/plugins/feifeifeimoon.neo-brutalism?catalog=community)
+- [Open in Orca](https://orca.dev/plugins/feifeifeimoon/orca-neo-brutalism)
 - Or install directly via CLI:
 
 ```sh

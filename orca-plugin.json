@@ -3,7 +3,7 @@
   "manifestVersion": 2,
   "id": "neo-brutalism",
   "name": "Neo Brutalism",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
   "description": "High-contrast Neo Brutalism and pop-art color themes for Orca: crisp ink borders, warm paper and dark ink canvases, a signal-yellow frame variant, and five vibrant signal accents (Yellow, Mint, Sky, Coral, Lavender) with matching syntax and terminal palettes.",
   "author": {
